@@ -1,5 +1,8 @@
 # Logos Bible Software On Linux Via Wine.
 
+- [Logos on ARM/AARCH64 Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux)
+- [Logos on Mobile Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-Mobile-Linux)
+
 ## Recommended Install
 
 Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://github.com/ferion11/LogosLinuxInstaller/issues/49)) introduced in Logos 9.10+. Unfortunately, due to a resource update following the 9.13 release, our preferred install is no longer viable unless you disable automatic downloads and are okay no longer downloading resources. This requires a known good install that does not apply the updates. Therefore, our recommended install is 9.13 with the menu bug.
