@@ -22,7 +22,7 @@ Please see the Git Issues tracker. Also note:
 - Updating (regression): https://bugs.winehq.org/show_bug.cgi?id=49767 Don’t know how to address this. Data loss occurs sometimes on update (this has always been the case, but the regression is that no updates happen at all. Logos reports no updates available but can download new resources and data sets. It is still possible to update manually.)
 - Menus (regression): https://bugs.winehq.org/show_bug.cgi?id=52380 Not technically a regression in wine since this issue appears from Logos 9.10 onwards, it reveals a bug in wine.
 
-Please see the Logos Wine Bug Fixing Guide in order to help improve Logos on Wine.
+Please see the [Bug Fixing Guide](https://github.com/ferion11/LogosLinuxInstaller/wiki/Bug-Fixing-Guide) in order to help improve Logos on Wine.
 
 ## Distro Specific Issues
 
