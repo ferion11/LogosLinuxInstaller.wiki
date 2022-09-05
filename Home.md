@@ -5,9 +5,9 @@
 
 ## Recommended Install
 
-Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://github.com/ferion11/LogosLinuxInstaller/issues/49)) introduced in Logos 9.10+. Unfortunately, due to a resource update following the 9.13 release, our preferred install is no longer viable unless you disable automatic downloads and are okay no longer downloading resources. This requires a known good install that does not apply the updates. Therefore, our recommended install is 9.13 with the menu bug.
+Our recommended install is 9.13+ on Wine 7.0+ with the [menu bug](https://bugs.winehq.org/show_bug.cgi?id=52380). Many bugs have been fixed in Wine 7.0+.
 
-Many bugs have been fixed in Wine 7.0+.
+Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://github.com/ferion11/LogosLinuxInstaller/issues/49)) introduced in Logos 9.10+. Unfortunately, due to a resource update following the 9.13 release, our preferred install is no longer viable unless you disable automatic downloads and are okay no longer downloading resources. This requires a known good install that has not applied the library updates. Therefore, our recommended install is 9.13 with the menu bug.
 
 ### Uninstalling and Reinstalling
 
