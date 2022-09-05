@@ -18,6 +18,9 @@ $HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/
 $HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
 $HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
 ```
+## Wine Bottles Install [WIP]
+
+[Bottles](https://github.com/bottlesdevs/Bottles) is a management interface for wine, which installs its software in "bottles".
 
 ## Known Issues
 
