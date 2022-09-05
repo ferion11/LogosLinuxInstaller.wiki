@@ -1,5 +1,7 @@
 # Logos Bible Software On Linux Via Wine
 
+This page is for running Logos on x86_64 desktop Linux. For other installs, see:
+
 - [Logos on ARM/AARCH64 Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux)
 - [Logos on Mobile Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-Mobile-Linux)
 
