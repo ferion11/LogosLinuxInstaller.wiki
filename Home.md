@@ -11,7 +11,7 @@ Many bugs have been fixed in Wine 7.0+.
 
 ### Uninstalling and Reinstalling
 
-Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible_Linux_P). If you wish to reinstall and maintain data, Logos data is stored in the following directories:
+Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible_Linux_P). If you wish to reinstall and maintain data, Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
 
 ```
 $HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
