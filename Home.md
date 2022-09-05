@@ -9,6 +9,16 @@ Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://g
 
 Many bugs have been fixed in Wine 7.0+.
 
+### Uninstalling and Reinstalling
+
+Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible_Linux_P). If you wish to reinstall and maintain data, Logos data is stored in the following directories:
+
+```
+$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
+$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
+$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
+```
+
 ## Known Issues
 
 Please see the Git Issues tracker. Also note:
