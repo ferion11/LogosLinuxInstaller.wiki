@@ -6,6 +6,8 @@ This page is for running Logos on x86_64 desktop Linux. For other installs, see:
 - [Logos on ARM/AARCH64 Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux)
 - [Logos on Mobile Linux](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-Mobile-Linux)
 
+Linux remains officially unsupported but we are moving in the right direction! For support use [Telegram](https://t.me/linux_logos) or [Matrix](https://matrix.to/#/#logosbible:matrix.org). Telegram and Matrix are bridged.
+
 ## Recommended Install
 
 While we are waiting on public download links for Logos 10, this script is limited to Logos 9. Please see https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos---Verbum-10-for-Linux-Release-Notes for Logos 10 if you have purchased the upgrade.
