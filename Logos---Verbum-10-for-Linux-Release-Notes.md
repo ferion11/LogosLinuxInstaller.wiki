@@ -72,4 +72,14 @@ Only thing left to do is run Logos:
 5. Audio books play!  
 6. Everything is faster, installation is drastically faster, indexing is also much faster, other areas also improved.   
   
-Given the above, my own choice is to use it as my daily driver… I think most people will feel it is reliable enough for day to day work. However, our testing pool is very small - just 4 of us so early adopters do so at their own risk! **Please make a full backup of your data!**
+Given the above, my own choice is to use it as my daily driver… I think most people will feel it is reliable enough for day to day work. However, our testing pool is very small - just 4 of us so early adopters do so at their own risk! **Please make a full backup of your data!**  
+
+## GUI Install
+
+For many users: e.g. Ubuntu. May prefer a GUI install to scripting.
+
+E.g. if you are on Ubuntu and you can install wine 7.18 staging. And it must be the staging version. You can probably simply double click the LogosSetup.exe installer and you are good to go. I believe it will actually sort you out a desktop and menu shortcut too!  
+  
+The login page may be a bit garbled but if you can manage to enter your email address and password its all fine from there. I recommend choosing minimal install and then adding more resources later. Later you can turn off hardware acceleration in Logos program settings to remove black boxes from the startup but I don't think its worth it to sacrifice the acceleration.  
+  
+This approach would put Logos into the default .wine prefix but its beautifully GUI centered.
