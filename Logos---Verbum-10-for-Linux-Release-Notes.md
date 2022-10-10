@@ -14,7 +14,7 @@ Linux remains officially unsupported but we are moving in the right direction! F
 
 Getting the dotnet patch into staging is a big win. The installation is much simpler than before owing to the use of dotnet 6 and some extra bundling of dependencies in the Logos installer. Many users may find no custom config is needed and you don’t need to install the linux version of dotnet 6 either.
 
-## Install Procedure
+## Install Procedure - GUI section further down
 
 Sorry no download links until Faithlife make it available to all… currently only those licensed are supposed to have access.
 
