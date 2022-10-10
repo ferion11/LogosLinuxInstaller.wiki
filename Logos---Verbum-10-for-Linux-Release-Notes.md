@@ -1,30 +1,32 @@
 Good news, it works!
  
 You can run Logos 10 on Linux from release day… and yes it was a challenge getting it ready for you all - enjoy!
-With special thanks to: Bradley Grainger (from Faithlife) and our Beta Linux Group: James Bernard, Frank Sauer, Taylor Wright, and John Goodman.
+With special thanks to:  
+Bradley Grainger (from Faithlife) and our Beta Linux Group: James Bernard, Frank Sauer, Taylor Wright, and John Goodman.
 
-**Behind the scenes:**
+**Behind the scenes:**  
 We are very grateful to Faithlife! With the release of Logos 10, we have seen significant signs of concern for Linux customers. Firstly, they allowed a limited few of us early access in order to work on it so that it could be ready for release day. Secondly, we have seen them bugfix code and make it work for Linux - which is a wonderful gesture. Thirdly, we continue to have occasional interaction and advice from Devs. 
 Linux remains officially unsupported but we are moving in the right direction! For support use Telegram https://t.me/linux_logos
 
 Getting the dotnet patch into staging is a big win. The installation is much simpler than before owing to the use of dotnet 6 and some extra bundling of dependencies in the Logos installer. Many users may find no custom config is needed and you don’t need to install the linux version of dotnet 6 either.
 
-**Install Procedure:**
+**Install Procedure:**  
 
 Sorry no download links until Faithlife make it available to all… currently only those licensed are supposed to have access.
-Please make a full backup of your data!
+Please make a full backup of your data!  
+
 Install wine 7.18 staging or newer (a required patch is only in staging, earlier versions won’t run or will crash intermittently)
-Some users will need to substitute wine for wine64 e.g. Pop OS? Some users may need to give a full path to wine64 e.g. on Steam deck.
-`    1. mkdir Logos10`
-`    2. cd Logos10`
-`    3. mkdir data`
-`    4. WINEPREFIX=~/Logos10/data wine64 winecfg (set win ver to 10)`
-`    5. WINEPREFIX=~/Logos10/data winetricks settings fontsmooth=rgb` (probably not needed)
-`    6. WINEPREFIX=~/Logos10/data winetricks settings renderer=gdi` (optional in wine but not needed in proton, same effect is to turn of acceleration in Logos own program settings, but better to have the acceleration IMHO)
+Some users will need to substitute wine for wine64 e.g. Pop OS? Some users may need to give a full path to wine64 e.g. on Steam deck.  
+    1. `mkdir Logos10`  
+    2. `cd Logos10`  
+    3. `mkdir data`  
+    4. `WINEPREFIX=~/Logos10/data wine64 winecfg` (set win ver to 10)    
+    5. `WINEPREFIX=~/Logos10/data winetricks settings fontsmooth=rgb` (probably not needed)  
+    6. `WINEPREFIX=~/Logos10/data winetricks settings renderer=gdi` (optional in wine but not needed in proton, same effect is to turn of acceleration in Logos own program settings, but better to have the acceleration IMHO)  
 run the LogosInstaller.exe (note the download progress slider doesn’t work but it is downloading) inc full path to LogosInstaller.exe
-`WINEPREFIX=~/Logos10/data wine64 LogosInstaller.exe`
-Run Logos
-`WINEPREFIX=~/Logos10/data wine64 ./data/drive_c/users/$USER/AppData/Local/Logos/Logos.exe`
+    7. `WINEPREFIX=~/Logos10/data wine64 LogosInstaller.exe`  
+Run Logos  
+    8. `WINEPREFIX=~/Logos10/data wine64 ./data/drive_c/users/$USER/AppData/Local/Logos/Logos.exe`  
 
 **Traffic Lights Colour System.**
 Green (fix exists / is coming soon), Amber (no fix but still usable), Red (bug prevents daily driver usage)
