@@ -33,7 +33,7 @@ Some users will need to substitute wine for wine64 e.g. Pop OS? Some users may n
 
 Run the LogosInstaller.exe (note the download progress slider doesn’t work but it is downloading). Make sure to include full path to LogosInstaller.exe:
 
-7. `WINEPREFIX=~/Logos10/data wine64 /path/to/LogosInstaller.exe`  
+7. `WINEPREFIX=~/Logos10/data wine64 /PATH/TO/LogosInstaller.exe`  
 
 Only thing left to do is run Logos:
 
