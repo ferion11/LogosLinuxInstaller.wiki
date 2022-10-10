@@ -41,13 +41,13 @@ Run Logos
 
 **Known issues in Logos 10 not present in Logos 9**
     1. &#128994; Media browser and some images don’t show. A patch is included in proton which fixes this. I have not yet been able to isolate it but it should be possible with a full regression test. The patch will likely land in wine without intervention anyway so look out for an update soon.  
-    2. &#128994; Searching causes a crash in proton… otherwise I would recommend that instead of wine because the media browser works, the fix is present in wine though so proton will likely get an update without intervention.
-G The download progress bar in the installer doesn’t progress as it download the msi. This is such a minor niggle we will report it but consider it a WONTFIX.  
-    3. &#128992; GE-Proton and GE-Wine may well be useful soon but there is a regression in one of them which causes a launch crash. It is fairly important we find this and try to get it fixed otherwise we might see it merged into wine. A regression test is needed.  
-    4. ~~&#128308; dotnet 6 apps all crash on load~~ - fixed in wine 7.15 staging  
-    5. ~~&#128308; Logos crashes on load every 2nd time due to dictionary file error~~ - fixed in wine 7.18 staging  
-    6. ~~&#128308; crash every time something is typed in the commad box~~ - fixed  
-    7. ~~&#128308; installer fails to run without .net 4.8 installed, mono works!~~ - fixed not needed at all  
+    2. &#128994; Searching causes a crash in proton… otherwise I would recommend that instead of wine because the media browser works, the fix is present in wine though so proton will likely get an update without intervention.  
+    3. &#128994; The download progress bar in the installer doesn’t progress as it download the msi. This is such a minor niggle we will report it but consider it a WONTFIX.  
+    4. &#128992; GE-Proton and GE-Wine may well be useful soon but there is a regression in one of them which causes a launch crash. It is fairly important we find this and try to get it fixed otherwise we might see it merged into wine. A regression test is needed.  
+    5. ~~&#128308; dotnet 6 apps all crash on load~~ - fixed in wine 7.15 staging  
+    6. ~~&#128308; Logos crashes on load every 2nd time due to dictionary file error~~ - fixed in wine 7.18 staging  
+    7. ~~&#128308; crash every time something is typed in the commad box~~ - fixed  
+    8. ~~&#128308; installer fails to run without .net 4.8 installed, mono works!~~ - fixed not needed at all  
 
 **Better than in Logos 9:**
     1. Occasional indexer crashes in Logos 8-9 seem not to be present in Logos 10 -[ https://bugs.winehq.org/show_bug.cgi?id=50227](https://bugs.winehq.org/show_bug.cgi?id=50227)  
@@ -55,6 +55,6 @@ G The download progress bar in the installer doesn’t progress as it download t
     3. No need to install corefonts.  
     4. With proton gl rendering with hardware acceleration works!  
     5. Audio books play!  
-    6. Everything is faster, installation is drastically faster, indexing is also much faster, other areas also improved. 
+    6. Everything is faster, installation is drastically faster, indexing is also much faster, other areas also improved.   
   
 Given the above, my own choice is to use it as my daily driver… I think most people will feel it is reliable enough for day to day work. However, our testing pool is very small - just 4 of us so early adopters do so at their own risk! **Please make a full backup of your data!**
