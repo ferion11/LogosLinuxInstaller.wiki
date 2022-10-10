@@ -30,8 +30,10 @@ Some users will need to substitute wine for wine64 e.g. Pop OS? Some users may n
 4. `WINEPREFIX=~/Logos10/data wine64 winecfg` (set win ver to 10)    
 5. `WINEPREFIX=~/Logos10/data winetricks settings fontsmooth=rgb` (probably not needed)  
 6. `WINEPREFIX=~/Logos10/data winetricks settings renderer=gdi` (optional in wine but not needed in proton, same effect is to turn of acceleration in Logos own program settings, but better to have the acceleration IMHO)  
-run the LogosInstaller.exe (note the download progress slider doesn’t work but it is downloading) inc full path to LogosInstaller.exe
-7. `WINEPREFIX=~/Logos10/data wine64 LogosInstaller.exe`  
+
+Run the LogosInstaller.exe (note the download progress slider doesn’t work but it is downloading). Make sure to include full path to LogosInstaller.exe:
+
+7. `WINEPREFIX=~/Logos10/data wine64 /path/to/LogosInstaller.exe`  
 
 Only thing left to do is run Logos:
 
