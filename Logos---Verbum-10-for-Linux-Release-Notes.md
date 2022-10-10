@@ -10,7 +10,7 @@ Bradley Grainger (from Faithlife) and our Beta Linux Group: James Bernard, Frank
 
 We are very grateful to Faithlife! With the release of Logos 10, we have seen significant signs of concern for Linux customers. Firstly, they allowed a limited few of us early access in order to work on it so that it could be ready for release day. Secondly, we have seen them bugfix code and make it work for Linux - which is a wonderful gesture. Thirdly, we continue to have occasional interaction and advice from Devs. 
 
-Linux remains officially unsupported but we are moving in the right direction! For support use Telegram https://t.me/linux_logos
+Linux remains officially unsupported but we are moving in the right direction! For support use [Telegram](https://t.me/linux_logos) or [Matrix](https://matrix.to/#/#logosbible:matrix.org).
 
 Getting the dotnet patch into staging is a big win. The installation is much simpler than before owing to the use of dotnet 6 and some extra bundling of dependencies in the Logos installer. Many users may find no custom config is needed and you don’t need to install the linux version of dotnet 6 either.
 
