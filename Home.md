@@ -51,6 +51,15 @@ Please see the [Bug Fixing Guide](https://github.com/ferion11/LogosLinuxInstalle
 
 If you discover an issue with your distro, please add it here.
 
+### Steam Proton
+
+Logos can be run using Valve's Steam Proton fork of wine. The binary should be located in the following directory, unless you have moved it or are using a different library location:
+
+`/home/$USER/.local/share/Steam/steamapps/common/Proton - Experimental/files/bin/wine64`
+`/home/$USER/.local/share/Steam/steamapps/common/Proton - Experimental/files/bin/wineserver`
+
+Replace any calls to wine64 or wineserver with these binaries. NOTE: Linux requires that paths with whitespaces in them be quoted, either with single or double quotes. A whitespace is viewed as a breaking character and your system will likely tell you that Proton is a directory if you do not quote.
+
 ## Potential Ways to Improve Logos On Linux
 
 * Mods to Ferion11's script. 
