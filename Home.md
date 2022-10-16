@@ -60,6 +60,21 @@ Logos can be run using Valve's Steam Proton fork of wine. The binary should be l
 
 Replace any calls to wine64 or wineserver with these binaries. NOTE: Linux requires that paths with whitespaces in them be quoted, either with single or double quotes. A whitespace is viewed as a breaking character and your system will likely tell you that Proton is a directory if you do not quote.
 
+### Steamdeck
+
+The steamdeck has a locked down filesystem. There are some missing dependencies which cause irregular crashes in Logos. These can be installed following this sequence:
+1. Enter Desktop Mode
+2. Use `passwd` to create a password for the deck user, unless you already did this.
+3. Disable read-only mode: `sudo steamos-readonly disable`
+4. Initialize pacman keyring: `sudo pacman-key --init`
+5. Populate pacman keyring with the default Arch Linux keys: `sudo pacman-key --populate archlinux`
+6. Get package lists: `sudo pacman -Fy`
+7. Install dependencies: `sudo pacman -S samba`
+
+Packages you install may be overwritten by the next Steam OS update, but you can easily reinstall them if that happens.
+
+After these steps you can go ahead and run the ferion script.
+
 ## Potential Ways to Improve Logos On Linux
 
 * Mods to Ferion11's script. 
