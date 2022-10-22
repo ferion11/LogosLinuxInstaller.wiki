@@ -15,17 +15,17 @@ Linux remains officially unsupported but we are moving in the right direction! F
 Getting the dotnet patch into staging is a big win. The installation is much simpler than before owing to the use of dotnet 6 and some extra bundling of dependencies in the Logos installer. Many users may find no custom config is needed and you don’t need to install the linux version of dotnet 6 either.
 
 ## Install Procedure - GUI section further down
-A Logos 10 installer here: https://github.com/jg00dman/LogosLinuxInstaller/blob/Logos-10/install_Logos10_download.sh  
+A Logos 10 installer here: hhttps://github.com/ferion11/LogosLinuxInstaller/blob/master/Logos10_Setup.sh
 
-A Verbum 10 installer here: https://github.com/jg00dman/LogosLinuxInstaller/blob/Verbum-10/install_Verbum10_download.sh  
+A Verbum 10 installer here: https://github.com/ferion11/LogosLinuxInstaller/blob/master/Verbum10_Setup.sh
 
-Download the raw version of the script and then type chmod u+x ./install_Verbum10_download.sh or Logos etc to make it executable.  
+Download the raw version of the script and then type chmod u+x ./Logos10_Setup.sh or Verbum, etc., to make it executable.  
   
-Then run it with ./install_Verbum10_download.sh  
+Then run it with `./Logos10_Setup.sh`.  
   
 You get a choice to use an appImage for wine which is a good idea because it keeps it separate from whatever is on your system.  
   
-You have to download the actual installer for Logos or Verbum and place them in the directory the script creates called LogosBible10 or VerbumBible10 in your home directory. The script will then run the installer for you having set everything up.  
+You have to download the actual installer for Logos or Verbum and place them in the directory the script creates called LogosBible10 or VerbumBible10 in your home directory. The script will then run the installer for you having set everything up. This should be unnecessary in time.
 
 ## Manual Install
 
