@@ -18,12 +18,12 @@ Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://g
 
 ### Uninstalling and Reinstalling
 
-Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible_Linux_P). If you wish to reinstall and maintain data, Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
+Uninstalling is as simple as deleting the wine bottle (e.g., ~/Logos10). If you wish to reinstall and maintain data, Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
 
 ```
-$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
-$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
-$HOME/LogosBible_Linux_P/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
+$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
+$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
+$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
 ```
 ## Wine Bottles Install [WIP]
 
@@ -73,20 +73,19 @@ The steamdeck has a locked down filesystem. There are some missing dependencies 
 
 Packages you install may be overwritten by the next Steam OS update, but you can easily reinstall them if that happens.
 
-After these steps you can go ahead and run the ferion script.
+After these steps you can go ahead and run the your install script.
 
 ## Potential Ways to Improve Logos On Linux
 
-* Mods to Ferion11's script. 
-  * Check if LogosBible_Linux_P exists?
-  * Offer to update?
-    * Possibly check Logos version somehow again installer version
+* Mods to the scripted install. 
+  * Check if Logos folder already exists?
+  * Offer to update Logos
+    * Possibly check Logos version somehow against installer version
   * If updating
     * Rename to _temp
     * Install as usual
     * Copy user dirs and shortcut dir back into new install before first run
     * Offer to create the shortcut
-  * Modify Launch script to check for updates?
-  * Combine the two install scripts into a single script. Ferion is opposed to combining controlPanel.sh and the Logos.sh, but he says the two install scripts diverged due to appimage issues. There are ongoing issues with the wine64 appimage. This will need extensive comparison.
-  * Add CLI args for headless/automated install (i.e., no zenity). T. H. Wright got the basics in place; now it needs verification and testing. See: https://github.com/ferion11/LogosLinuxInstaller/pull/32
-
+  * Combine the four install scripts into one (two?)
+  * Add CLI args for headless/automated install (i.e., no zenity). See: https://github.com/ferion11/LogosLinuxInstaller/pull/74
+* Create a Bottles installer. Effort ongoing: (https://github.com/jg00dman/programs)
