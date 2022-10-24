@@ -21,9 +21,9 @@ Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://g
 Uninstalling is as simple as deleting the wine bottle (e.g., ~/Logos10). If you wish to reinstall and maintain data, Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
 
 ```
-$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
-$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
-$HOME/Logos10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
+$HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
+$HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
+$HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
 ```
 ## Wine Bottles Install [WIP]
 
