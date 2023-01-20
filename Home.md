@@ -37,8 +37,8 @@ Please see the Git Issues tracker. Also note:
 - Speech (enhancement): https://bugs.winehq.org/show_bug.cgi?id=47922 Frank and John working on.
 - Printing (enhancement): Doesn’t work if win version is set to win10. Doesn’t print to all printers. Some characters in the footers are missing.
 - Faithlife Assistant: https://bugs.winehq.org/show_bug.cgi?id=52379 Fix already in staging… will track through to completion.
-- Error in Async Work. See #105.
-- Logos becomes unresponsive after a time. See #101.
+- Error in Async Work. See https://github.com/ferion11/LogosLinuxInstaller/issues/105.
+- Logos becomes unresponsive after a time. See https://github.com/ferion11/LogosLinuxInstaller/issues/101.
 
 ### Regressions
 
@@ -86,6 +86,4 @@ After these steps you can go ahead and run the your install script.
     * Install as usual
     * Copy user dirs and shortcut dir back into new install before first run
     * Offer to create the shortcut
-  * Combine the four install scripts into one (two?)
-  * Add CLI args for headless/automated install (i.e., no zenity). See: https://github.com/ferion11/LogosLinuxInstaller/pull/74
 * Create a Bottles installer. Effort ongoing: (https://github.com/jg00dman/programs)
