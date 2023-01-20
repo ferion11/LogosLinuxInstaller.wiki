@@ -78,12 +78,12 @@ After these steps you can go ahead and run the your install script.
 ## Potential Ways to Improve Logos On Linux
 
 * Mods to the scripted install. 
-  * Check if Logos folder already exists?
-  * Offer to update Logos
+  * Check if Logos folder already exists? See https://github.com/ferion11/LogosLinuxInstaller/issues/129.
+  * Offer to update Logos. See https://github.com/ferion11/LogosLinuxInstaller/issues/130.
     * Possibly check Logos version somehow against installer version
-  * If updating
-    * Rename to _temp
-    * Install as usual
-    * Copy user dirs and shortcut dir back into new install before first run
-    * Offer to create the shortcut
+    * If updating
+      * Rename to _temp
+      * Install as usual
+      * Copy user dirs and shortcut dir back into new install before first run
+      * Offer to create the shortcut
 * Create a Bottles installer. Effort ongoing: (https://github.com/jg00dman/programs)
