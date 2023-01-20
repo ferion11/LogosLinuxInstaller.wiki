@@ -33,7 +33,7 @@ Please see the Git Issues tracker. Also note:
 
 ### Enhancements Needed
 
-- Media Playback (enhancement): https://bugs.winehq.org/show_bug.cgi?id=47905 patch which prevents crash but functionality needs to be created in wine, developer aware and helping.
+- Media Playback (enhancement): https://bugs.winehq.org/show_bug.cgi?id=47905 patch which prevents crash but functionality needs to be created in wine, developer aware and helping. See https://github.com/ferion11/LogosLinuxInstaller/issues/87.
 - Speech (enhancement): https://bugs.winehq.org/show_bug.cgi?id=47922 Frank and John working on.
 - Printing (enhancement): Doesn’t work if win version is set to win10. Doesn’t print to all printers. Some characters in the footers are missing.
 - Faithlife Assistant: https://bugs.winehq.org/show_bug.cgi?id=52379 Fix already in staging… will track through to completion.
@@ -42,7 +42,7 @@ Please see the Git Issues tracker. Also note:
 
 ### Regressions
 
-- Updating (regression): https://bugs.winehq.org/show_bug.cgi?id=49767 Don’t know how to address this. Data loss occurs sometimes on update (this has always been the case, but the regression is that no updates happen at all. Logos reports no updates available but can download new resources and data sets. It is still possible to update manually.)
+- Updating (regression): https://bugs.winehq.org/show_bug.cgi?id=49767 Don’t know how to address this. Data loss occurs sometimes on update (this has always been the case, but the regression is that no updates happen at all. Logos reports no updates available but can download new resources and data sets. It is still possible to update manually.). See https://github.com/ferion11/LogosLinuxInstaller/issues/120.
 - Menus (regression): https://bugs.winehq.org/show_bug.cgi?id=52380 Not technically a regression in wine since this issue appears from Logos 9.10 onwards, it reveals a bug in wine.
 
 Please see the [Bug Fixing Guide](https://github.com/ferion11/LogosLinuxInstaller/wiki/Bug-Fixing-Guide) in order to help improve Logos on Wine.
