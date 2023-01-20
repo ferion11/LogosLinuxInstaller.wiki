@@ -37,6 +37,8 @@ Please see the Git Issues tracker. Also note:
 - Speech (enhancement): https://bugs.winehq.org/show_bug.cgi?id=47922 Frank and John working on.
 - Printing (enhancement): Doesn’t work if win version is set to win10. Doesn’t print to all printers. Some characters in the footers are missing.
 - Faithlife Assistant: https://bugs.winehq.org/show_bug.cgi?id=52379 Fix already in staging… will track through to completion.
+- Error in Async Work. See #105.
+- Logos becomes unresponsive after a time. See #101.
 
 ### Regressions
 
