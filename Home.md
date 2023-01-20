@@ -10,11 +10,9 @@ Linux remains officially unsupported but we are moving in the right direction! F
 
 ## Recommended Install
 
-While we are waiting on public download links for Logos 10, this script is limited to Logos 9. Please see https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos---Verbum-10-for-Linux-Release-Notes for Logos 10 if you have purchased the upgrade.
+Our recommended install is to use Logos 10 with Wine 7.18+ or with Proton.
 
-Our recommended install will be Logos 10, but until the public download links are available, we would recommend installing Logos 9.13+ on Wine 7.0+ with the [menu bug](https://bugs.winehq.org/show_bug.cgi?id=52380). Many bugs have been fixed in Wine 7.0+.
-
-Our preferred install is 9.9 on Wine 7.0+ due to a menu bug (see [#49](https://github.com/ferion11/LogosLinuxInstaller/issues/49)) introduced in Logos 9.10+. Unfortunately, due to a resource update following the 9.13 release, our preferred install is no longer viable unless you disable automatic downloads and are okay no longer downloading resources. This requires a known good install that has not applied the library updates. Therefore, our recommended install is 9.13 with the menu bug.
+Note there are issues with Wine 7.19–22 with using the .exe installer. The script uses the .msi installer and should bypass this issue. The latest work in Logos and Wine 8.0+ should make the .exe installer work well again.
 
 ### Uninstalling and Reinstalling
 
