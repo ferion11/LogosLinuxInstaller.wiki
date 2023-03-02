@@ -60,7 +60,7 @@ Logos can be run using Valve's Steam Proton fork of wine. The binary should be l
 
 Replace any calls to wine64 or wineserver with these binaries. NOTE: Linux requires that paths with whitespaces in them be quoted, either with single or double quotes. A whitespace is viewed as a breaking character and your system will likely tell you that Proton is a directory if you do not quote.
 
-### Steam Deck (n.b. also includes arch linux dependencies (see point 7)
+### Steam Deck (n.b. also includes arch linux dependencies (see point 9)
 
 The steam deck has a locked down filesystem. There are some missing dependencies which cause irregular crashes in Logos. These can be installed following this sequence:
 1. Enter Desktop Mode
