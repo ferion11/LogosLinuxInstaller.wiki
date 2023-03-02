@@ -75,7 +75,7 @@ The steam deck has a locked down filesystem. There are some missing dependencies
 
 Packages you install may be overwritten by the next Steam OS update, but you can easily reinstall them if that happens.
 
-After these steps you can go ahead and run the your install script.
+After these steps you can go ahead and run the your install script but choose to use the appImage rather than any other wine or proton installed on the system. The appImage is tested and reliable, proton gets frequent updates which can break compatibility.
 
 ## Potential Ways to Improve Logos On Linux
 
