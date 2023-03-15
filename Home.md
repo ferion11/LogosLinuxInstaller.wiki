@@ -80,7 +80,6 @@ After these steps you can go ahead and run the your install script but choose to
 ## Potential Ways to Improve Logos On Linux
 
 * Mods to the scripted install. 
-  * Check if Logos folder already exists? See https://github.com/ferion11/LogosLinuxInstaller/issues/129.
   * Offer to update Logos. See https://github.com/ferion11/LogosLinuxInstaller/issues/130.
     * Possibly check Logos version somehow against installer version
     * If updating
