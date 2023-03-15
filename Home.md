@@ -14,6 +14,8 @@ Our recommended install is to use Logos 10 with Wine 7.18+ or with Proton.
 
 Note there are issues with Wine 7.19–22 with using the .exe installer. The script uses the .msi installer and should bypass this issue. The latest work in Logos and Wine 8.0+ should make the .exe installer work well again.
 
+There is a bug in Wine 8.0 that prevents Logos from launching. Use 8.1+.
+
 ### Backups, Uninstalling, Reinstalling
 
 Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible10). Likewise you should be able to rsync the directory between different installs if need be.
