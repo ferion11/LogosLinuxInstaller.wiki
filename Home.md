@@ -14,15 +14,18 @@ Our recommended install is to use Logos 10 with Wine 7.18+ or with Proton.
 
 Note there are issues with Wine 7.19–22 with using the .exe installer. The script uses the .msi installer and should bypass this issue. The latest work in Logos and Wine 8.0+ should make the .exe installer work well again.
 
-### Uninstalling and Reinstalling
+### Backups, Uninstalling, Reinstalling
 
-Uninstalling is as simple as deleting the wine bottle (e.g., ~/Logos10). If you wish to reinstall and maintain data, Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
+Uninstalling is as simple as deleting the wine bottle (e.g., ~/LogosBible10). Likewise you should be able to rsync the directory between different installs if need be.
+
+If you wish to backup or maintain recently indexed data, the needed Logos data is stored in the following directories. Please note these are standard for the script; if you have moved them around, adjust the $HOME variable:
 
 ```
 $HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Data
 $HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Documents
 $HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
 ```
+
 ## Wine Bottles Install [WIP]
 
 [Bottles](https://github.com/bottlesdevs/Bottles) is a management interface for wine, which installs its software in "bottles".
