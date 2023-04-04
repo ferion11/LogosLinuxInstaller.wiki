@@ -2,9 +2,9 @@
 
 ## Android App
 
-Recent tests using Waydroid on the Original PinePhone have proved to be hardware accelerated and smooth during use. To install Logos Bible for Android on your Linux computer or mobile device, you will need to install Waydroid, the GAPPS image for Waydroid,[^0] and then register the Waydroid install. Once installed and initiated, start the session.
+Recent tests using Waydroid on the Original PinePhone have proved to be hardware accelerated and smooth during use. To install Logos Bible for Android on your Linux computer or mobile device, you will need to install Waydroid, the GAPPS image for Waydroid, and then register the Waydroid install. Once installed and initiated, start the session.
 
-[^0]: You may not need the GAPPS image to log in but you may be able to get away with a regular image. If you have trouble logging in, the issue may be your password. The Android app does not like all characters, such as `\`. I haven't tested a known Android-approved password on a non-GAPPS image.
+**NOTE:** You may not need the GAPPS image to log in but you may be able to get away with a regular image. If you have trouble logging in, the issue may be your password. The Android app does not like all characters, such as `\`. I haven't tested a known Android-approved password on a non-GAPPS image.
 
 `waydroid session start`
 
