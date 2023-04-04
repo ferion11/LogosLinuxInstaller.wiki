@@ -24,4 +24,4 @@ Once done, you will need to wait until Google's system processes this request. I
 
 ## Desktop App
 
-This requires utilizing the same procedures for [Linux on ARM/AARC64](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux).
+This requires utilizing the same procedures for [Linux on ARM/AARCH64](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux).
