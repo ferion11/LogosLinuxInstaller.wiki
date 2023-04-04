@@ -20,7 +20,7 @@ The query will return a number. You must copy that number and paste it into the 
 
 https://www.google.com/android/uncertified
 
-Once done, you will need to wait until Google's system processes this request. It may take some time. Once done, you can log in to the Android app.
+Once done, you will need to wait until Google's system processes this request. It may take some time. Once done, you can log in to the Android app. Download and install it from either the Google Play Store or the Aurora Store.
 
 ## Desktop App
 
