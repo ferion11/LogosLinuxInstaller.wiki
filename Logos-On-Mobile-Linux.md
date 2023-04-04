@@ -24,6 +24,12 @@ https://www.google.com/android/uncertified
 
 Once done, you will need to wait until Google's system processes this request. It may take some time. Once done, you can log in to the Android app. Download and install it from either the Google Play Store, the Aurora Store, or APK Mirror.
 
+Downloaded resources are stored in:
+
+```
+/var/lib/waydroid/data/media/0/Android/data/com.logos.androidlogos/install/resources/
+```
+
 ## Desktop App
 
 This requires utilizing the same procedures for [Linux on ARM/AARCH64](https://github.com/ferion11/LogosLinuxInstaller/wiki/Logos-On-ARM-AARCH64-Linux).
