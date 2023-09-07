@@ -28,6 +28,12 @@ $HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Applic
 $HOME/LogosBible10/data/wine64_bottle/drive_c/users/$USER/Local\ Settings/Application\ Data/Logos/Users
 ```
 
+## Snap Install
+
+Snap is package management tool developed by Canonical, who maintains the Ubuntu distribution. While multiple distributions can use Snap, Ubuntu pushes it heavily. You can find install instructions for Logos using Snap here:
+
+[Logos through Snapcraft](https://snapcraft.io/logos10-unofficial)
+
 ## Wine Bottles Install [WIP]
 
 [Bottles](https://github.com/bottlesdevs/Bottles) is a management interface for wine, which installs its software in "bottles".
