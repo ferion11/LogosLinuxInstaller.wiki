@@ -90,15 +90,17 @@ After these steps you can go ahead and run the your install script but choose to
 
 ### ChromeOS Using Crostini
 
-* These instructions assume the default Crostini (Debian) container is used.
+These instructions assume the default Crostini (Debian) container is used.
+
 1. Turn on the Linux environment in Settings > Advanced > Developers > Linux development environment. Set the size of the container to be large enough to hold your entire Logos library and space for indexing.
 1. Update the Crostini container from the Crostini terminal with sudo apt update and sudo apt upgrade.
-1. Install Wine staging from winehq.org, or alternatively just use the appimage option when you run the Logos installation script.
-1. Satisfy the dependencies to run the Logos installation script from the Crostini terminal by sudo apt install patch lsof wget sed grep gawk winbind cabextract x11-apps bc libxml2-utils curl.
-1. Install a dialog program from the Crostini terminal with sudo apt install dialog, sudo apt install zenity, or sudo apt install whiptail.
-1. Download the LogosLinuxInstaller.sh script, move it to your Linux files using the ChromeOS Files app, make the script executable (chmod +x LogosLinuxInstaller.sh), and run the script (./LogosLinuxInstaller.sh).
-1. Once Logos loads and indexes, if scrolling is laggy, try changing the default font to default sans serif (YMMV).
-* A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as start up the interlinear boxes.
+2. Install Wine staging from winehq.org, or alternatively just use the appimage option when you run the Logos installation script.
+3. Satisfy the dependencies to run the Logos installation script from the Crostini terminal by sudo apt install patch lsof wget sed grep gawk winbind cabextract x11-apps bc libxml2-utils curl.
+4. Install a dialog program from the Crostini terminal with sudo apt install dialog, sudo apt install zenity, or sudo apt install whiptail.
+5. Download the LogosLinuxInstaller.sh script, move it to your Linux files using the ChromeOS Files app, make the script executable (chmod +x LogosLinuxInstaller.sh), and run the script (./LogosLinuxInstaller.sh).
+6. Once Logos loads and indexes, if scrolling is laggy, try changing the default font to default sans serif (YMMV).
+
+A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as start up the interlinear boxes.
 
 ## Potential Ways to Improve Logos On Linux
 
