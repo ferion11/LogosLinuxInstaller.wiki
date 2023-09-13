@@ -98,7 +98,7 @@ These instructions assume the default Crostini (Debian) container is used.
 3. Satisfy the dependencies to run the Logos installation script from the Crostini terminal by sudo apt install patch lsof wget sed grep gawk winbind cabextract x11-apps bc libxml2-utils curl.
 4. Install a dialog program from the Crostini terminal with sudo apt install dialog, sudo apt install zenity, or sudo apt install whiptail.
 5. Download the LogosLinuxInstaller.sh script, move it to your Linux files using the ChromeOS Files app, make the script executable (chmod +x LogosLinuxInstaller.sh), and run the script (./LogosLinuxInstaller.sh).
-6. Once Logos loads and indexes, if scrolling is laggy, try changing the default font to default sans serif (YMMV).
+6. While running Logos in a Crostini container on ChromeOS will not have the same level of performance as running it on bare metal, try changing the default font to default sans serif if scrolling is laggy (YMMV).
 
 A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as the login box, start up splash screen, library box, and interlinear boxes.
 
