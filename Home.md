@@ -92,7 +92,7 @@ After these steps you can go ahead and run the your install script but choose to
 
 These instructions assume the default Crostini (Debian) container is used.
 
-1. Turn on the Linux environment in Settings > Advanced > Developers > Linux development environment. Set the size of the container to be large enough to hold your entire Logos library and space for indexing.
+1. Turn on the Linux environment in Settings > Advanced > Developers > Linux development environment. Set the size of the container large enough to hold your entire Logos library and space for indexing.
 1. Update the Crostini container from the Crostini terminal with sudo apt update and sudo apt upgrade.
 2. Install Wine staging from winehq.org, or alternatively just use the appimage option when you run the Logos installation script.
 3. Satisfy the dependencies to run the Logos installation script from the Crostini terminal by sudo apt install patch lsof wget sed grep gawk winbind cabextract x11-apps bc libxml2-utils curl.
