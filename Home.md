@@ -88,6 +88,19 @@ Packages you install may be overwritten by the next Steam OS update, but you can
 
 After these steps you can go ahead and run the your install script but choose to use the appImage rather than any other wine or proton installed on the system. The appImage is tested and reliable, proton gets frequent updates which can break compatibility.
 
+### ChromeOS Using Crostini
+
+* These instructions assume the default Crostini (Debian) container is used.
+* Turn on the Linux environment in Settings > Advanced > Developers > Linux development environment. Set the size of the container to be large enough to hold your entire Logos library and space for indexing.
+* Update the Crostini container from the Crostini terminal with sudo apt update and sudo apt upgrade.
+* Install Wine staging from winehq.org, or alternatively just use the appimage option when you run the Logos installation script.
+* Satisfy the dependencies to run the Logos installation script from the Crostini terminal by sudo apt install patch lsof wget sed grep gawk winbind cabextract x11-apps bc libxml2-utils curl.
+* Install a dialog program from the Crostini terminal with sudo apt install dialog, sudo apt install zenity, or sudo apt install whiptail.
+* Download the LogosLinuxInstaller.sh script, move it to your Linux files using the ChromeOS Files app, make the script executable (chmod +x LogosLinuxInstaller.sh), and run the script (./LogosLinuxInstaller.sh).
+
+* Once Logos loads and indexes, if scrolling is laggy, try changing the default font to default sans serif (YMMV).
+* A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as start up the interlinear boxes.
+
 ## Potential Ways to Improve Logos On Linux
 
 * Mods to the scripted install. 
