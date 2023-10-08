@@ -73,7 +73,7 @@ Replace any calls to wine64 or wineserver with these binaries. NOTE: Linux requi
 
 ### Steam Deck (n.b. also includes arch linux dependencies (see point 9)
 
-The steam deck has a locked down filesystem. There are some missing dependencies which cause irregular crashes in Logos. These can be installed following this sequence: [update see https://github.com/ferion11/LogosLinuxInstaller/issues/203]
+The steam deck has a locked down filesystem. There are some missing dependencies which cause irregular crashes in Logos. These can be installed following this sequence: [update there is now a steam deck dependency script:  [https://github.com/ferion11/LogosLinuxInstaller/issues/203](https://github.com/ferion11/LogosLinuxInstaller/issues/203)]
 1. Enter Desktop Mode
 2. Use `passwd` to create a password for the deck user, unless you already did this.
 3. Disable read-only mode: `sudo steamos-readonly disable`
