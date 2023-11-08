@@ -56,13 +56,11 @@ A full list is here: https://source.winehq.org/git/?p=wine.git;a=tags
 
 **Setup a build environment**
 
-I was using Kubuntu 21.10. I had to install a few packages to get going.
+I was using Kubuntu 23.10. I had to install a few packages to get going.
 
 ```
-sudo apt install git build-essential gcc-mingw-w64 libgstreamer1.0-dev libgstreamer-plugins-good1.0-d libgstreamer-plugins-base1.0-dev libusb libusb-dev libjxr-dev libvkd3d-utils libvkd3d-dev libvulkan-dev libfaudio-dev libvkd3d-headers
+sudo apt install git build-essential gcc-mingw-w64 libgstreamer1.0-dev libgstreamer-plugins-good1.0-0 libgstreamer-plugins-base1.0-dev libusb-1.0-0 libusb-1.0-0-dev libjxr-dev libvkd3d-utils1 libvkd3d-dev libvulkan-dev libfaudio-dev libvkd3d-headers libjpeg62
 ```
-
-Also libjpeg62 fixed an issue with no icons appearing.
 
 **Build wine**
 
