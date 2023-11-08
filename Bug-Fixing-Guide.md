@@ -59,7 +59,7 @@ A full list is here: https://source.winehq.org/git/?p=wine.git;a=tags
 I was using Kubuntu 23.10. I had to install a few packages to get going.
 
 ```
-sudo apt install git build-essential gcc-mingw-w64 libgstreamer1.0-dev libgstreamer-plugins-good1.0-0 libgstreamer-plugins-base1.0-dev libusb-1.0-0 libusb-1.0-0-dev libjxr-dev libvkd3d-utils1 libvkd3d-dev libvulkan-dev libfaudio-dev libvkd3d-headers libjpeg62
+sudo apt install git build-essential gcc-mingw-w64 libgstreamer1.0-dev libgstreamer-plugins-good1.0-0 libgstreamer-plugins-base1.0-dev libusb-1.0-0 libusb-1.0-0-dev libjxr-dev libvkd3d-utils1 libvkd3d-dev libvulkan-dev libfaudio-dev libvkd3d-headers libjpeg62 flex bison libfreetype-dev libpulse-dev libasound2-dev libdbus-1-dev libfontconfig-dev libgnutls28-dev libgl-dev libunwind-dev libx11-dev libxcomposite-dev libxcursor-dev libxfixes-dev libxi-dev libxrandr-dev libxrender-dev libxext-dev libosmesa6-dev libsdl2-dev libudev-dev libvulkan-dev libcups2-dev samba-dev
 ```
 
 **Build wine**
