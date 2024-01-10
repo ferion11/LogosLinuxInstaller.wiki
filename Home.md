@@ -100,7 +100,7 @@ These instructions assume the default Crostini (Debian) container is used.
 5. Download the LogosLinuxInstaller.sh script, move it to your Linux files using the ChromeOS Files app, make the script executable (chmod +x LogosLinuxInstaller.sh), and run the script (./LogosLinuxInstaller.sh).
 6. While running Logos in a Crostini container on ChromeOS will not have the same performance as running it on bare metal, try changing the default book font in the Logos program settings to default sans serif if scrolling is laggy (YMMV).
 
-A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as the login box, start up splash screen, library box, and interlinear boxes.
+A known issue with Logos in Crostini is that there are black boxes surrounding certain graphical elements such as the login box, start up splash screen, library box, and interlinear boxes. The fix is for ChromeOS users to open their Chrome browser, type chrome//flags in the search box and search for Crostini GPU support, and change the value from Default to Disabled.
 
 ## Potential Ways to Improve Logos On Linux
 
